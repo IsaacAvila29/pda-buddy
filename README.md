@@ -10,4 +10,4 @@ Widget asistente para macOS escrito en Rust, con **Roberbot** (un perro robot en
 Proyecto personal para aprender Rust. Estado: diseño y planeación.
 
 - Arquitectura: [docs/arquitectura.md](docs/arquitectura.md)
-- Tareas: issues y tablero Kanban del proyecto "pda-buddy" en GitHub Projects.
+- Tareas: [tablero Kanban](https://github.com/users/IsaacAvila29/projects/6) con los issues del repo.

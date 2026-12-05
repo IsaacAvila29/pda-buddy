@@ -65,7 +65,7 @@ Siempre cuantizado a 4 bits y con salida restringida (JSON schema) para tool cal
 ## Flujo de trabajo
 
 - Repo: `IsaacAvila29/pda-buddy` (público). Tareas como issues pequeños en el tablero Kanban del GitHub
-  Project "pda-buddy". Sin milestones.
+  Project "pda-buddy" (https://github.com/users/IsaacAvila29/projects/6). Sin milestones.
 - Etiquetas: `core`, `modelo`, `seguridad`, `ui`, `investigación`, `decisión`.
 - Una rama por issue; referenciar el issue en commits y PRs (`#n`).
 - Sin GitHub Actions ni CI por ahora. Verificar en local (`cargo fmt`, `cargo clippy`, `cargo test` de lo
