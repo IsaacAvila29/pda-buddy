@@ -20,6 +20,9 @@ impl HelloWorld {
         }
     }
 }
+fn llamar_hola_mundo() {
+    println!("AAAAAAAA");
+}
 
 impl Render for HelloWorld {
     fn render(&mut self, _: &mut Window, _: &mut Context<Self>) -> impl IntoElement {
@@ -38,7 +41,8 @@ impl Render for HelloWorld {
                     .primary()
                     .label("Let's Go!")
                     .on_click(|_, _, _| {
-                        println!("Hola mundo");
+                        // println!("Hola mundo");
+                        llamar_hola_mundo();
                     }),
             )
             .child(
